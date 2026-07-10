@@ -1,0 +1,1 @@
+This is a tool to draw an image and convert it to ASCII art.
